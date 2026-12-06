@@ -4,11 +4,10 @@ Number=1
 Rows=1
 
 [Effect-blur]
-BlurStrength=13
-Saturation=241
+BlurStrength=11
+Saturation=203
 
 [Effect-translucency]
-Inactive=86
 MoveResize=46
 
 [NightColor]
@@ -31,6 +30,10 @@ tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"wi
 [Tiling][1184a162-4d92-4636-812b-de9f8b22dc78][557bed83-7a91-4178-9701-d5b337ebf9eb]
 padding=4
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.15},{"layoutDirection":"floating","tiles":[{"height":0.25,"width":0.14999999999999997,"x":0.175,"y":0.05}],"width":0.15000000000000005},{"layoutDirection":"floating","tiles":[{"height":0.14999999999999997,"width":0.2999999999999997,"x":0.35468749999999993,"y":0.1506944444444444},{"height":0.15000000000000002,"width":0.2999999999999997,"x":0.35468749999999993,"y":0.27569444444444446}],"width":0.5},{"width":0.19999999999999996}]}
+
+[Tiling][1184a162-4d92-4636-812b-de9f8b22dc78][5dd251e0-c380-4b04-b7dd-6ae61af08605]
+padding=4
+tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
 
 [Tiling][1184a162-4d92-4636-812b-de9f8b22dc78][863862ac-097d-4f11-9cf9-67b26709a31d]
 tiles={"layoutDirection":"horizontal","tiles":[{"width":0.25},{"width":0.5},{"width":0.25}]}
