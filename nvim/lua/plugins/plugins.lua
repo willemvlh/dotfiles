@@ -30,7 +30,16 @@ return {
       "theHamsta/nvim-dap-virtual-text"
     },
   },
-  { "nvim-treesitter/nvim-treesitter", branch = 'master', lazy = false, build = ":TSUpdate" },
+  {
+    "nvim-treesitter/nvim-treesitter",
+    branch = 'main',
+    lazy = false,
+    build = ":TSUpdate",
+    config = function()
+      -- Install parsers matching the queries this plugin ships (no-op when already installed)
+      require("nvim-treesitter").install({ "markdown", "markdown_inline", "lua", "vim", "vimdoc", "query", "c", "java" })
+    end,
+  },
   { "github/copilot.vim" },
   { 'akinsho/toggleterm.nvim',         version = "*",     config = true },
   { "mfussenegger/nvim-jdtls", dependencies = { "mfussenegger/nvim-dap" } }
