@@ -40,7 +40,6 @@ return {
       require("nvim-treesitter").install({ "markdown", "markdown_inline", "lua", "vim", "vimdoc", "query", "c", "java" })
     end,
   },
-  { "github/copilot.vim" },
   { 'akinsho/toggleterm.nvim',         version = "*",     config = true },
   { "mfussenegger/nvim-jdtls", dependencies = { "mfussenegger/nvim-dap" } }
 }

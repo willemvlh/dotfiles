@@ -157,6 +157,19 @@ vim.lsp.config('*', {
 
 vim.lsp.enable('gopls')
 
+-- oxlint's language server is built into oxlint itself (`oxlint --lsp`);
+-- use the project's own copy so it matches `npm run lint`.
+vim.lsp.config('oxlint', {
+  cmd = function(dispatchers, config)
+    return vim.lsp.rpc.start(
+      { config.root_dir .. '/node_modules/.bin/oxlint', '--lsp' },
+      dispatchers,
+      { cwd = config.root_dir }
+    )
+  end,
+})
+vim.lsp.enable('oxlint')
+
 vim.lsp.config('clangd', {
   capabilities = capabilities,
   cmd = { 'clangd', '--compile-commands-dir=%/..' }
@@ -285,15 +298,6 @@ for i = 1, 4 do
 end
 
 
-
---Copilot
---Use <C-J> to accept copilot suggestions
-vim.keymap.set('i', '<C-J>', 'copilot#Accept("\\<CR>")', {
-  expr = true,
-  replace_keycodes = false
-})
-vim.g.copilot_no_tab_map = true
-vim.g.copilot_proxy_strict_ssl = false
 
 vim.cmd("runtime macros/matchit.vim")
 
